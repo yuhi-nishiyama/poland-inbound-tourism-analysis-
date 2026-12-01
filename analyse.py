@@ -19,3 +19,21 @@ key = "2025_thousand"
 for r in sorted(c,key=lambda r:float(r[key]),reverse=True)[:5]:
     print(f"{r['market']}: {float(r[key])/1000:.2f}m")
 print("Peak month:",max(m,key=lambda r:float(r[key]))["month"])
+
+# Business-focused indicators; all counts in thousands unless specified.
+print("\nLargest increases in trips (thousands)")
+named = [r for r in c if not r["market"].startswith("Other")]
+for r in sorted(named, key=lambda r: float(r[key])-float(r["2024_thousand"]), reverse=True)[:5]:
+    print(f"{r['market']}: +{float(r[key])-float(r['2024_thousand']):,.1f}k")
+months = {int(r["month"]): float(r[key]) for r in m}
+print(f"Jul-Aug share: {(months[7]+months[8])/annual[2025]:.1%}")
+print(f"Aug / Feb: {months[8]/months[2]:.2f}x")
+print("\n2026 accommodation arrivals (different statistical population)")
+for r in read("latest_2026.csv"):
+    print(f"{r['period']}: {float(r['foreign_arrivals_m']):.1f}m, YoY +{r['foreign_yoy_pct']}%")
+spending = {r["market"]: float(r["usd_per_trip"]) for r in read("spending.csv")}
+print(f"2025 estimated spending excluding resale: USD {annual[2025]*spending['All markets']/1_000_000:.2f}bn")
+print(f"Overseas group / all markets: {spending['Overseas group']/spending['All markets']:.2f}x")
+print("\n2027 scenarios (not validated forecasts)")
+for growth in (0, .05, .10):
+    print(f"Growth {growth:+.0%}: {22.8*(1+growth):.2f}m")
