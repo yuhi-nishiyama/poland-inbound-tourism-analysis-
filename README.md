@@ -1,42 +1,65 @@
 # Poland inbound tourism | Turystyka przyjazdowa do Polski
 
-**2025: 21.41 million international overnight tourist trips (+8.6% YoY).**  
-2025: 21,41 mln przyjazdów turystów zagranicznych (+8,6% r/r).
+**Update / Aktualizacja: 2 December 2026**
 
-## 01 Market size / Wielkość rynku
-
-| Year | Tourist trips |
+| Indicator / Wskaźnik | Result / Wynik |
 |---|---:|
-| 2024 | 19.72m |
-| 2025 | **21.41m** |
-| 2026 | 22.8m (conditional ministry projection, 30 June 2026; not actual) |
+| 2025 international overnight tourist trips | **21.41m (+8.6%)** |
+| H1 2026 foreign accommodation arrivals | **4.2m (+10.5%)** |
+| Jul–Aug 2026 foreign accommodation arrivals | **2.2m (+5.7%)** |
 
-## 02 Source markets / Rynki pochodzenia
+Different statistical populations: overnight trips include private stays; accommodation statistics cover surveyed establishments.
 
-| Market / Rynek | 2025 trips | YoY |
+## 01 Market growth / Wzrost rynku
+
+| Market / Rynek | 2025 trips | Extra trips vs 2024 |
 |---|---:|---:|
-| Germany / Niemcy | 6.74m | +7.7% |
-| Ukraine / Ukraina | 3.74m | +3.6% |
-| UK / Wielka Brytania | 1.23m | +13.2% |
-| USA / USA | 0.71m | +11.4% |
-| Italy / Włochy | 0.69m | +20.6% |
+| Germany | 6.735m | +481k |
+| United Kingdom | 1.229m | +143k |
+| Ukraine | 3.740m | +130k |
+| Italy | 0.687m | +117k |
+| Czechia | 0.627m | +96k |
 
-Germany and Ukraine account for approximately 49% of international overnight trips. Test acquisition campaigns in the UK and Italy alongside the largest markets.
+Germany leads absolute growth. Test UK, Italy and Czechia acquisition campaigns; do not interpret all trips as hotel customers.
 
-## 03 Seasonality / Sezonowość
+![Largest source-market increases](growth.svg)
+
+## 02 Seasonality / Sezonowość
 
 ![Monthly international overnight tourist arrivals](monthly.svg)
 
-July and August are the peak months. Test early booking offers and prepare capacity before summer.
+July–August account for 22.9% of annual overnight trips. August demand is 1.92 times February demand. In summer 2026, foreign accommodation nights rose 8.4%, ahead of arrivals (+5.7%).
 
-## 04 Spending / Wydatki
+## 03 Customer value / Wartość klienta
 
-2025 shares: personal shopping 42.4%, accommodation 19.8%, food 18.2%, transport 12.4%. Test accommodation and dining packages; national expenditure shares are not individual company revenue.
+![Average spending per international trip](spending.svg)
 
-## Data and methods / Dane i metody
+Average spending in Poland, excluding resale goods: USD 439 per trip (2025). Selected overseas markets average USD 1,324 as a group, not each country. Approximate total: USD 9.40bn (21.414m × USD 439, not an official aggregate).
 
-[Monthly CSV](monthly.csv) · [Market CSV](markets.csv) · [Python](analyse.py)
+38.3% used hotels/motels/inns; 43.3% stayed with friends or family. Leisure accounts for 26.4% of trips; 79.5% organize their trips independently.
 
-Sources: [Ministry of Sport and Tourism, 2025 inbound travel report, tables 2, 3, 9](https://www.gov.pl/attachment/b13bb02b-944f-4de5-991b-ecc0d3ee3aa7); [June 2026 conditional outlook](https://www.gov.pl/web/sport/dobre-perspektywy-dla-polskiej-turystyki-w-2026-r).
+## 04 2027 planning scenarios / Scenariusze na 2027
 
-Coverage: overnight trips by non-residents, including non-leisure purposes, excluding same-day visitors. Market is country of residence. The monthly and market data are rounded official estimates; use published annual totals. No independent 2027 forecast yet. CSVs are transcribed snapshots, not automated API downloads. Run `python analyse.py`.
+| Assumed growth from 2026 ministry scenario | 2027 trips |
+|---|---:|
+| 0% | 22.80m |
+| +5% | 23.94m |
+| +10% | 25.08m |
+
+Illustrative scenarios only, based on the ministry's conditional 2026 outlook of 22.8m, published 30 June 2026. Neither a final 2026 result nor a validated 2027 forecast.
+
+## 05 Business actions / Rekomendacje
+
+| Business | Action to test | KPI |
+|---|---|---|
+| Hotels | German and English landing pages; shoulder-season offers | Direct booking rate, RevPAR |
+| Tour operators | English-language short tours and modular experiences | Conversion, contribution margin |
+| Restaurants & retail | Multilingual menus and local-product offers | Spend per customer |
+
+H1 2026 foreign accommodation arrivals grew faster than domestic arrivals (10.5% vs 6.4%). Nearly 60% of foreign summer accommodation arrivals concentrated in Mazowieckie, Małopolskie and Zachodniopomorskie.
+
+## Data & methods / Dane i metody
+
+[Technical notes](METHODS.md) · [Python](analyse.py) · [Monthly](monthly.csv) · [Markets](markets.csv) · [2026 accommodation](latest_2026.csv) · [Spending](spending.csv) · [Visitor profile](profile.csv)
+
+Run `python analyse.py`. Sources: [Ministry annual report](https://www.gov.pl/attachment/b13bb02b-944f-4de5-991b-ecc0d3ee3aa7), [POT](https://www.pot.gov.pl/pl/pcb/news-pl/wakacje-2026-polska-turystyka-rosnie-trzy-razy-szybciej-niz-unijna-srednia/), [GUS](https://new.stat.gov.pl/informacje-prasowe/polska-przezywa-turystyczny-boom-rekord-padl-nie-tylko-w-wakacje), [Ministry 2026 outlook](https://www.gov.pl/web/sport/dobre-perspektywy-dla-polskiej-turystyki-w-2026-r). Independent research; not a company-specific revenue forecast.
