@@ -1,5 +1,7 @@
 # Poland inbound tourism | Turystyka przyjazdowa do Polski
 
+**[Business brief (PDF, one page)](reports/poland-tourism-business-brief.pdf)**
+
 **Update / Aktualizacja: 2 December 2026**
 
 | Indicator / Wskaźnik | Result / Wynik |
