@@ -8,6 +8,8 @@
 | H1 2026 foreign accommodation arrivals | **4.2m (+10.5%)** |
 | Jul–Aug 2026 foreign accommodation arrivals | **2.2m (+5.7%)** |
 
+**Latest official update (30 November 2026):** combined domestic and inbound tourism expenditure was estimated at PLN 96bn for January–August 2026 (+8.9% YoY); this is not inbound-only spending. The ministry reports +8.5% inbound growth for 2025 in its November summary; this project uses the detailed April table (+8.6%). [Source](https://www.gov.pl/web/sport/turystyka-jako-sila-rozwoju-gospodarczego-polski).
+
 Different statistical populations: overnight trips include private stays; accommodation statistics cover surveyed establishments.
 
 ## 01 Market growth / Wzrost rynku
@@ -20,7 +22,7 @@ Different statistical populations: overnight trips include private stays; accomm
 | Italy | 0.687m | +117k |
 | Czechia | 0.627m | +96k |
 
-Germany leads absolute growth. Test UK, Italy and Czechia acquisition campaigns; do not interpret all trips as hotel customers.
+Germany and Ukraine represent 48.9% of trips. Germany leads absolute growth. Test UK, Italy and Czechia acquisition campaigns; do not interpret all trips as hotel customers.
 
 ![Largest source-market increases](growth.svg)
 
@@ -28,7 +30,7 @@ Germany leads absolute growth. Test UK, Italy and Czechia acquisition campaigns;
 
 ![Monthly international overnight tourist arrivals](monthly.svg)
 
-July–August account for 22.9% of annual overnight trips. August demand is 1.92 times February demand. In summer 2026, foreign accommodation nights rose 8.4%, ahead of arrivals (+5.7%).
+June–September account for 41.7% of annual trips. July–August account for 22.9% of annual overnight trips. August demand is 1.92 times February demand. In summer 2026, foreign accommodation nights rose 8.4%, ahead of arrivals (+5.7%).
 
 ## 03 Customer value / Wartość klienta
 
