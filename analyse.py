@@ -37,3 +37,8 @@ print(f"Overseas group / all markets: {spending['Overseas group']/spending['All 
 print("\n2027 scenarios (not validated forecasts)")
 for growth in (0, .05, .10):
     print(f"Growth {growth:+.0%}: {22.8*(1+growth):.2f}m")
+
+# Concentration and staffing indicators used in the December business brief.
+print(f"June–September share: {sum(months[i] for i in range(6,10))/annual[2025]:.1%}")
+core = sum(float(r[key]) for r in c if r["market"] in {"Germany", "Ukraine"})
+print(f"Germany and Ukraine share: {core/annual[2025]:.1%}")
