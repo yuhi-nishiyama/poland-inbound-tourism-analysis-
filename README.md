@@ -88,10 +88,10 @@ Run `python analyse.py`. Sources: [Ministry annual report](https://www.gov.pl/at
 
 | Residence market/group | USD per trip |
 |---|---:|
-| Selected overseas markets (USA, Japan, Canada, South Korea, Australia) | 1,324 |
+| Five overseas countries (USA, Japan, Canada, South Korea, Australia) | 1,324 |
 | Nordic group (Denmark, Finland, Iceland, Norway, Sweden) | 453 |
 | UK | 442 |
-| All markets (weighted mean) | 439 |
+| Overall average (weighted mean) | 439 |
 | France | 438 |
 | Germany | 362 |
 | Ukraine | 238 |
